@@ -8,7 +8,7 @@
   <a href='https://arxiv.org/abs/2505.19377.pdf'>
     <img src='https://img.shields.io/badge/Paper-PDF-yellow?style=flat&logo=arXiv&logoColor=yellow'>
   </a>
-  <a href='https://neu-vi.github.io/ACMDM/'>
+  <a href='https://neu-3dvi.github.io/ACMDM/'>
   <img src='https://img.shields.io/badge/Project-Page-orange?style=flat&logo=Google%20chrome&logoColor=orange'></a>
   <a href='https://github.com/neu-vi/ACMDM'>
     <img src='https://img.shields.io/badge/GitHub-Code-black?style=flat&logo=github&logoColor=white'></a>
